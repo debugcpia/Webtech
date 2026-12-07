@@ -1,0 +1,32 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, san-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: darkblue;
+}
+
+.card {
+    width: 280px;
+    padding: 25px;
+    margin: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    background-color: white;
+}
+
+.card h2 {
+    color: navy;
+}
+
+.card p {
+    color: #444444;
+    line-height: 1.6;
+}
